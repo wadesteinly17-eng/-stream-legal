@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow">
-<title>Privacy Policy — Stream</title>
-<meta name="description" content="Privacy Policy for Stream, a music discovery app by Rize Labs LLC.">
+<title>Privacy Policy — SoundUp</title>
+<meta name="description" content="Privacy Policy for SoundUp, a music discovery app by Rize Labs LLC.">
 <style>
   :root{
     /* ─── Accent: the ONE value to change when your brand color is finalized ─── */
@@ -93,21 +93,22 @@
 <body>
 
 <header class="site">
-  <div class="wrap"><div class="brand">Stream <span>· by Rize Labs LLC</span></div></div>
+  <div class="wrap"><div class="brand">SoundUp <span>· by Rize Labs LLC</span></div></div>
 </header>
 
 <main>
   <div class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="effective">Effective date: July 13, 2026</p>
+    <p class="effective">Effective date: September 28, 2026</p>
     <p class="entity">Rize Labs LLC · <a href="mailto:support@streammusicapp.com">support@streammusicapp.com</a></p>
 
-    <p class="lede">This Privacy Policy explains how Rize Labs LLC (&ldquo;Rize Labs,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) collects, uses, and shares information when you use the Stream mobile application and related services (collectively, &ldquo;Stream&rdquo; or the &ldquo;Service&rdquo;). By using Stream, you agree to the practices described here.</p>
+    <p class="lede">This Privacy Policy explains how Rize Labs LLC (&ldquo;Rize Labs,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) collects, uses, and shares information when you use the SoundUp mobile application and related services (collectively, &ldquo;SoundUp&rdquo; or the &ldquo;Service&rdquo;). By using SoundUp, you agree to the practices described here.</p>
 
     <nav class="toc" aria-label="Table of contents">
       <h2>Contents</h2>
       <ol>
         <li><a href="#collect">Information we collect</a></li>
+        <li><a href="#ai">AI processing</a></li>
         <li><a href="#use">How we use information</a></li>
         <li><a href="#thirdparties">Third-party services</a></li>
         <li><a href="#share">How we share information</a></li>
@@ -125,7 +126,7 @@
 
       <h3>Information you provide</h3>
       <ul>
-        <li><strong>Account information.</strong> When you create an account, we collect your email address. Account creation and authentication are handled through our backend provider, Supabase. Your password is managed by that authentication system; we do not store your password in readable form.</li>
+        <li><strong>Account information.</strong> You can create an account with Sign in with Apple, with Google, or with an email address and password. We collect your email address, and if you sign in with Apple or Google, we may also receive the name associated with that account. Account creation and authentication are handled through our backend provider, Supabase. If you use an email address and password, your password is managed by that authentication system; we do not store your password in readable form.</li>
         <li><strong>Preferences.</strong> During onboarding and while using the app, you select artists and genres. We store these selections to build and personalize your feed.</li>
         <li><strong>Communications.</strong> If you email us for support, we receive your message, email address, and anything else you choose to include.</li>
       </ul>
@@ -138,15 +139,23 @@
       </ul>
 
       <div class="callout">
-        Stream does not collect precise location, your contacts, your photos, or microphone or camera data. Music playback uses Apple&rsquo;s iTunes Search API; we do not host or store audio files ourselves.
+        SoundUp does not collect precise location, your contacts, your photos, or camera data. SoundUp uses your microphone only while you are speaking a request on the Create tab, and only after you grant permission. Audio is sent to Apple&rsquo;s speech recognition service to convert it to text; we do not store recordings. Music playback uses Apple&rsquo;s iTunes Search API; we do not host or store audio files ourselves.
       </div>
 
       <h3>Payment information</h3>
-      <p>If you subscribe to Stream+, your purchase is processed by Apple through the App Store. We do not collect or receive your full payment card details. We may receive limited information from Apple confirming your subscription status.</p>
+      <p>When you subscribe to SoundUp, your purchase is processed by Apple through the App Store. We do not collect or receive your full payment card details. We may receive limited information from Apple confirming your subscription status.</p>
+    </section>
+
+    <section id="ai">
+      <h2 class="sec"><span class="num">2</span> AI processing</h2>
+      <p>SoundUp uses artificial intelligence to build your music feeds. When you create a feed &mdash; by typing a request, speaking one, or tapping a suggested pick &mdash; we send that request to Anthropic, our AI provider, so it can select songs for you. Depending on what you ask for, the request may also include the artists you follow or selected when you signed up, and the song a recommendation is based on.</p>
+      <p>We do not send your name, email address, or account identifier to Anthropic. Anthropic processes this information on our behalf to return song recommendations and does not use it to train its models.</p>
+      <p>We do not store the requests you make with your account. Our servers keep operational logs of requests, without your name, email address, or account identifier, for a limited time to diagnose problems.</p>
+      <p>SoundUp also analyzes a short audio preview of a reference song to estimate its mood and energy when you ask for songs similar to it. This analysis happens on our own servers and the audio is not stored.</p>
     </section>
 
     <section id="use">
-      <h2 class="sec"><span class="num">2</span> How we use information</h2>
+      <h2 class="sec"><span class="num">3</span> How we use information</h2>
       <p>We use the information we collect to:</p>
       <ul>
         <li>Create and manage your account and authenticate you;</li>
@@ -154,26 +163,31 @@
         <li>Personalize your feed and music recommendations based on your preferences and activity;</li>
         <li>Send you transactional emails, such as email confirmation and important account notices;</li>
         <li>Provide customer support and respond to your requests;</li>
-        <li>Manage Stream+ subscriptions and confirm subscription status with Apple;</li>
+        <li>Manage SoundUp subscriptions and confirm subscription status with Apple;</li>
         <li>Monitor, secure, and improve the Service, including debugging and preventing abuse or fraud; and</li>
         <li>Comply with legal obligations and enforce our Terms of Service.</li>
       </ul>
     </section>
 
     <section id="thirdparties">
-      <h2 class="sec"><span class="num">3</span> Third-party services</h2>
-      <p>Stream relies on the following third-party providers to operate. Each processes information under its own privacy policy, and we encourage you to review them:</p>
+      <h2 class="sec"><span class="num">4</span> Third-party services</h2>
+      <p>SoundUp relies on the following third-party providers to operate. Each processes information under its own privacy policy, and we encourage you to review them:</p>
       <ul>
-        <li><strong>Apple / iTunes Search API and Apple Music.</strong> We use Apple&rsquo;s iTunes Search API to provide 30-second music previews and related metadata (song titles, artists, artwork). Stream also includes links out to Apple Music through Apple&rsquo;s affiliate program; if you follow a link to Apple Music, your activity there is governed by Apple&rsquo;s policies. See Apple&rsquo;s Privacy Policy at <a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a>.</li>
+        <li><strong>Apple / iTunes Search API and Apple Music.</strong> We use Apple&rsquo;s iTunes Search API to provide 30-second music previews and related metadata (song titles, artists, artwork). SoundUp also includes links out to Apple Music through Apple&rsquo;s affiliate program; if you follow a link to Apple Music, your activity there is governed by Apple&rsquo;s policies. See Apple&rsquo;s Privacy Policy at <a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a>.</li>
+        <li><strong>Spotify.</strong> We use Spotify&rsquo;s Web API to find songs on Spotify, using only song and artist names. SoundUp also includes links out to Spotify; if you follow a link to Spotify, your activity there is governed by Spotify&rsquo;s policies. See Spotify&rsquo;s Privacy Policy at <a href="https://www.spotify.com/legal/privacy-policy/" rel="noopener">spotify.com/legal/privacy-policy</a>.</li>
         <li><strong>Supabase.</strong> Our backend provider, used for account creation, authentication, and database hosting. See <a href="https://supabase.com/privacy" rel="noopener">supabase.com/privacy</a>.</li>
         <li><strong>Resend.</strong> Our transactional email provider, used to deliver account confirmation and related emails. See <a href="https://resend.com/legal/privacy-policy" rel="noopener">resend.com/legal/privacy-policy</a>.</li>
-        <li><strong>Apple App Store.</strong> Processes Stream+ subscription payments and billing.</li>
+        <li><strong>Apple App Store.</strong> Processes SoundUp subscription payments and billing.</li>
+        <li><strong>RevenueCat.</strong> Manages SoundUp subscriptions and confirms your subscription status with Apple. RevenueCat receives your account identifier and purchase information. See <a href="https://www.revenuecat.com/privacy" rel="noopener">revenuecat.com/privacy</a>.</li>
+        <li><strong>Anthropic.</strong> Our AI provider, used to select songs for the feeds you create. See <a href="#ai">AI processing</a> for what is sent and how it is used, and <a href="https://www.anthropic.com/legal/privacy" rel="noopener">anthropic.com/legal/privacy</a>.</li>
+        <li><strong>Last.fm.</strong> Provides artist and song popularity data we use to rank recommendations. We do not send your personal information to Last.fm. See <a href="https://www.last.fm/legal/privacy" rel="noopener">last.fm/legal/privacy</a>.</li>
+        <li><strong>Expo.</strong> Delivers push notifications. If you allow notifications, your device&rsquo;s push token is sent to Expo&rsquo;s push service. See <a href="https://expo.dev/privacy" rel="noopener">expo.dev/privacy</a>.</li>
       </ul>
       <p>These providers may process information in the United States and other locations where they operate.</p>
     </section>
 
     <section id="share">
-      <h2 class="sec"><span class="num">4</span> How we share information</h2>
+      <h2 class="sec"><span class="num">5</span> How we share information</h2>
       <p><strong>We do not sell your personal information.</strong> We share information only in the following circumstances:</p>
       <ul>
         <li><strong>Service providers.</strong> With the third-party providers described above, so they can perform services on our behalf (such as hosting, authentication, and email delivery).</li>
@@ -184,24 +198,24 @@
     </section>
 
     <section id="retention">
-      <h2 class="sec"><span class="num">5</span> Retention &amp; deletion</h2>
+      <h2 class="sec"><span class="num">6</span> Retention &amp; deletion</h2>
       <p>We retain your personal information for as long as your account is active or as needed to provide the Service, comply with our legal obligations, resolve disputes, and enforce our agreements.</p>
       <p><strong>Deleting your account.</strong> You can delete your account at any time from within the app. This triggers a process (via a Supabase edge function) that deletes your account and associated personal data from our active systems. Some information may persist temporarily in encrypted backups and is purged on our routine backup cycle, or may be retained where required by law.</p>
       <p><strong>On-device data.</strong> The feed cached on your device is removed when you clear the app&rsquo;s data or uninstall the app.</p>
     </section>
 
     <section id="security">
-      <h2 class="sec"><span class="num">6</span> Security</h2>
+      <h2 class="sec"><span class="num">7</span> Security</h2>
       <p>We use reasonable administrative, technical, and organizational measures designed to protect your information, including encryption of data in transit and reliance on established providers for authentication and data storage. However, no method of transmission or storage is completely secure, and we cannot guarantee absolute security. You are responsible for keeping your account credentials confidential.</p>
     </section>
 
     <section id="children">
-      <h2 class="sec"><span class="num">7</span> Children&rsquo;s privacy</h2>
-      <p>Stream is not directed to children under the age of 13, and we do not knowingly collect personal information from children under 13. If you are under 13, please do not use the Service or provide any information about yourself. If we learn that we have collected personal information from a child under 13, we will take steps to delete it. If you believe a child under 13 has provided us information, please contact us at <a href="mailto:support@streammusicapp.com">support@streammusicapp.com</a>.</p>
+      <h2 class="sec"><span class="num">8</span> Children&rsquo;s privacy</h2>
+      <p>SoundUp is not directed to children under the age of 13, and we do not knowingly collect personal information from children under 13. If you are under 13, please do not use the Service or provide any information about yourself. If we learn that we have collected personal information from a child under 13, we will take steps to delete it. If you believe a child under 13 has provided us information, please contact us at <a href="mailto:support@streammusicapp.com">support@streammusicapp.com</a>.</p>
     </section>
 
     <section id="california">
-      <h2 class="sec"><span class="num">8</span> California privacy rights</h2>
+      <h2 class="sec"><span class="num">9</span> California privacy rights</h2>
       <p>If you are a California resident, the California Consumer Privacy Act, as amended (&ldquo;CCPA&rdquo;), gives you certain rights regarding your personal information.</p>
 
       <h3>Categories of information</h3>
@@ -209,10 +223,10 @@
       <table class="map">
         <thead><tr><th>Category</th><th>Examples</th></tr></thead>
         <tbody>
-          <tr><td>Identifiers</td><td>Email address, account identifier, IP address</td></tr>
+          <tr><td>Identifiers</td><td>Name (if you sign in with Apple or Google), email address, account identifier, IP address</td></tr>
           <tr><td>Customer records</td><td>Account details you provide</td></tr>
           <tr><td>Internet or network activity</td><td>Preferences, discovery and usage activity, app diagnostics</td></tr>
-          <tr><td>Commercial information</td><td>Subscription status for Stream+</td></tr>
+          <tr><td>Commercial information</td><td>SoundUp subscription status</td></tr>
         </tbody>
       </table>
       <p>We collect this information for the business purposes described in &ldquo;How we use information&rdquo; and share it with service providers as described in &ldquo;How we share information.&rdquo;</p>
@@ -233,12 +247,12 @@
     </section>
 
     <section id="changes">
-      <h2 class="sec"><span class="num">9</span> Changes to this policy</h2>
-      <p>We may update this Privacy Policy from time to time. When we do, we will revise the &ldquo;Effective date&rdquo; above and post the updated policy here. If we make material changes, we will provide additional notice as appropriate, such as within the app or by email. Your continued use of Stream after an update means you accept the revised policy.</p>
+      <h2 class="sec"><span class="num">10</span> Changes to this policy</h2>
+      <p>We may update this Privacy Policy from time to time. When we do, we will revise the &ldquo;Effective date&rdquo; above and post the updated policy here. If we make material changes, we will provide additional notice as appropriate, such as within the app or by email. Your continued use of SoundUp after an update means you accept the revised policy.</p>
     </section>
 
     <section id="contact">
-      <h2 class="sec"><span class="num">10</span> Contact us</h2>
+      <h2 class="sec"><span class="num">11</span> Contact us</h2>
       <p>If you have questions about this Privacy Policy or our data practices, contact us at:</p>
       <p>Rize Labs LLC<br>
       Email: <a href="mailto:support@streammusicapp.com">support@streammusicapp.com</a><br>
